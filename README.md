@@ -2,7 +2,7 @@
 
 ### Statistics undergraduate at McGill University
 
-- 🔭 I'm currently working on **market-making-simlation Project**
+- 🔭 I'm currently working on **market-making-simlation Project and resume-fit Project**
 
 - 🌱 I'm currently sharpening **Python and C++ skills through hands-on projects**
 
@@ -12,7 +12,7 @@
 
 - 📫 How to reach me **hengru.zhou2005@gmail.com**
 
-- ⚡ Fun fact **I trust statistics by day and astrology by night.**
+- ⚡ Fun fact **I think astrology is true science.**
 
 - 📄 Know about my experiences (Updated on Nov. 2026) **[https://drive.google.com/file/d/1YTrE03iVkbnNkP3d5shk1-f_Kc7mEJpN/view?usp=sharing](https://drive.google.com/file/d/1YTrE03iVkbnNkP3d5shk1-f_Kc7mEJpN/view?usp=sharing)**
 
