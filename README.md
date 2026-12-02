@@ -6,13 +6,11 @@
 
 - 🌱 I'm currently sharpening **Python and C++ skills through hands-on projects**
 
-- 🤝 I'm looking for help with **building MVPs and turning ideas into working prototypes**
-
 - 💬 Ask me about **Statistical Modelling and the intersection of statistics and computer science**
 
 - 📫 How to reach me **hengru.zhou2005@gmail.com**
 
-- ⚡ Fun fact **I think astrology is true science.**
+- ⚡ Fun fact **I have a collection of Harry Potter spells**
 
 - 📄 Know about my experiences (Updated on Nov. 2026) **[https://drive.google.com/file/d/1YTrE03iVkbnNkP3d5shk1-f_Kc7mEJpN/view?usp=sharing](https://drive.google.com/file/d/1YTrE03iVkbnNkP3d5shk1-f_Kc7mEJpN/view?usp=sharing)**
 
