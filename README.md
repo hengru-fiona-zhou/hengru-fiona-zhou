@@ -10,7 +10,7 @@
 
 - 📫 How to reach me **hengru.zhou2005@gmail.com**
 
-- ⚡ Fun fact **I believe dishwashers are one of humanity's greatest inventions**
+- ⚡ Fun fact **I never watched Marvel movies**
 
 - 📄 Know about my experiences (Updated on Nov. 2026) **[https://drive.google.com/file/d/1YTrE03iVkbnNkP3d5shk1-f_Kc7mEJpN/view?usp=sharing](https://drive.google.com/file/d/1YTrE03iVkbnNkP3d5shk1-f_Kc7mEJpN/view?usp=sharing)**
 
